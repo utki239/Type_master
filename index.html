@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeMaster Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>TypeMaster<span>Pro</span></h1>
+
+            <div class="mode-selector">
+                <button class="mode active" data-time="15">15s</button>
+                <button class="mode" data-time="30">30s</button>
+                <button class="mode" data-time="60">60s</button>
+            </div>
+        </header>
+
+        <!-- Stats -->
+        <div class="stats">
+
+            <div class="stat-box">
+                <span class="label">Time</span>
+                <span id="timer">60</span>
+            </div>
+
+            <div class="stat-box">
+                <span class="label">WPM</span>
+                <span id="wpm">0</span>
+            </div>
+
+            <div class="stat-box">
+                <span class="label">Accuracy</span>
+                <span id="accuracy">100%</span>
+            </div>
+
+        </div>
+
+        <!-- Progress -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <!-- Typing Area -->
+        <div class="typing-wrapper">
+
+            <div id="quote" class="quote">
+                Loading text...
+            </div>
+
+        </div>
+
+        <!-- Instructions -->
+        <div class="instructions">
+            Start typing anywhere to begin the test
+        </div>
+
+        <!-- Hidden Input -->
+        <input
+            type="text"
+            id="hiddenInput"
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="off"
+            spellcheck="false"
+        >
+
+        <!-- Controls -->
+        <div class="controls">
+
+            <button id="restartBtn">
+                Restart Test
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Result Modal -->
+    <div class="result-overlay hidden" id="resultOverlay">
+
+        <div class="result-card">
+
+            <h2>🎉 Test Complete</h2>
+
+            <div class="result-grid">
+
+                <div class="result-item">
+                    <span class="result-number" id="finalWPM">
+                        0
+                    </span>
+                    <span>WPM</span>
+                </div>
+
+                <div class="result-item">
+                    <span class="result-number" id="finalAccuracy">
+                        0%
+                    </span>
+                    <span>Accuracy</span>
+                </div>
+
+                <div class="result-item">
+                    <span class="result-number" id="finalChars">
+                        0
+                    </span>
+                    <span>Characters</span>
+                </div>
+
+            </div>
+
+            <div id="rank" class="rank">
+                Beginner
+            </div>
+
+            <button id="tryAgainBtn">
+                Try Again
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
